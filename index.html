@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>sensmenage · MasoTerapia para mujeres</title>
+<meta name="claude:search" content="Minimalist one-page website for a women-only holistic relaxation massage practice with music and aromatherapy and a mindful, tantric-inspired approach. Sections for the concept, three session styles, how to book, promotions, FAQ and WhatsApp contact with a QR code. Warm off-white and terracotta design, mobile first. Similar to a spa or wellness landing page.">
+<meta name="description" content="MasoTerapia sensmenage: masaje holístico para mujeres con música, aromaterapia y atención plena. Respeto, higiene y discreción.">
+<meta name="theme-color" content="#f6f1ea">
+<style>
+:root{--bg:#f6f1ea;--ink:#26302b;--mute:#5a635d;--line:#e2d9cc;--acc:#a8573a;--card:#fffdf9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;letter-spacing:-.01em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-family:Georgia,serif;font-size:21px;letter-spacing:.04em;text-decoration:none}
+.logo b{color:var(--acc);font-weight:400}
+nav a.l{font-size:14px;color:var(--mute);text-decoration:none;margin-left:22px}
+nav a.l:hover{color:var(--ink)}
+.hero{padding:72px 0 88px}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);margin-bottom:22px}
+h1{font-size:clamp(38px,7vw,66px);max-width:14ch}
+.lead{max-width:52ch;color:var(--mute);margin:26px 0 38px;font-size:19px}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:15px 30px;border-radius:999px;text-decoration:none;font-size:15px;letter-spacing:.03em;transition:.2s}
+.btn:hover{background:var(--acc)}
+.btn.o{background:none;color:var(--ink);border:1px solid var(--ink);margin-left:10px}
+.btn.o:hover{background:var(--ink);color:var(--bg)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:18px}
+.sub{color:var(--mute);max-width:58ch;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card .n{font-family:Georgia,serif;color:var(--acc);font-size:15px;margin-bottom:10px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--mute);font-size:15.5px}
+.card .t{margin-top:14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.steps{display:grid}
+.step{display:grid;grid-template-columns:56px 1fr;gap:6px;padding:22px 0;border-bottom:1px solid var(--line)}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:Georgia,serif;color:var(--acc);font-size:22px}
+.steps{counter-reset:s}
+.step h3{font-size:20px;margin-bottom:4px}
+.step p{color:var(--mute);font-size:15.5px}
+.note{background:var(--ink);color:var(--bg);border-radius:20px;padding:36px;display:grid;gap:10px}
+.note h3{font-size:24px}
+.note p{opacity:.85;font-size:16px;max-width:62ch}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-family:Georgia,serif;font-size:19px;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--acc)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin-top:10px;font-size:16px;max-width:60ch}
+.contact{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.qr{width:170px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px}
+.qr svg{display:block;width:100%;height:auto}
+.qrcap{font-size:12px;color:var(--mute);text-align:center;margin-top:8px;letter-spacing:.04em}
+.meta{margin-top:22px;color:var(--mute);font-size:15px;line-height:2}
+footer{padding:36px 0 90px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+.wa{position:fixed;right:18px;bottom:18px;background:#1d7d4c;color:#fff;border-radius:999px;padding:13px 20px;text-decoration:none;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.18);z-index:9}
+@media(max-width:640px){.contact{grid-template-columns:1fr}.qr{justify-self:start}.btn.o{margin:12px 0 0}nav a.l{display:none}.hero{padding:44px 0 60px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+<a class="logo" href="#">sens<b>menage</b></a>
+<div><a class="l" href="#concepto">Concepto</a><a class="l" href="#estilos">Estilos</a><a class="l" href="#reservar">Reservar</a><a class="l" href="#contacto">Contacto</a></div>
+</nav>
+<header class="hero">
+<p class="eyebrow">MasoTerapia sensmenage · Solo para mujeres</p>
+<h1>Un momento para la sensación.</h1>
+<p class="lead">El masaje es todo un arte. Masoterapia alternativa con música, aromaterapia y atención plena, para tu salud física, mental y espiritual, con amplio criterio y respeto.</p>
+<a class="btn" href="https://wa.me/525583019539?text=Hola%20Aar%C3%B3n%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20una%20sesi%C3%B3n." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+<a class="btn o" href="#estilos">Ver estilos</a>
+</header>
+</div>
+
+<section id="concepto"><div class="wrap">
+<h2>Un concepto en salud, bienestar y atención plena</h2>
+<p class="sub">sensmenage es una dinámica no tradicional: la sesión es para ti. Tú recibes, tú propones y tú defines tu comodidad, siempre con respeto y armonía.</p>
+<div class="grid">
+<div class="card"><div class="n">01</div><h3>Para ti</h3><p>Quien recibe eres tú. Puedes expresar lo que deseas, proponer y sugerir con total libertad.</p></div>
+<div class="card"><div class="n">02</div><h3>Criterio y respeto</h3><p>Sin etiquetas ni estereotipos. El respeto mutuo es tan importante como el criterio.</p></div>
+<div class="card"><div class="n">03</div><h3>Tu comodidad</h3><p>Tú decides cómo cubrirte y con qué nivel de interacción te sientes bien.</p></div>
+<div class="card"><div class="n">04</div><h3>Higiene y discreción</h3><p>Completa higiene, seguridad y confidencialidad, de tu parte y de la mía.</p></div>
+</div>
+</div></section>
+
+<section id="estilos"><div class="wrap">
+<h2>Estilos de sesión</h2>
+<p class="sub">Todas inician con apertura, meditación y calentamiento, con música y aromas elegidos para cada estilo.</p>
+<div class="grid">
+<div class="card"><div class="n">Holístico</div><h3>Relajante</h3><p>Relajación muscular con manos y antebrazos, respiración y técnicas alternativas. Música chill out y aromas de menta y lavanda.</p><div class="t">1:00 a 1:30 h</div></div>
+<div class="card"><div class="n">Sensorial</div><h3>Relajante-sensorial</h3><p>Relajación con un toque de sensualidad en los movimientos, con pluma y telas. Aromas de menta, pachulí y romero.</p><div class="t">1:30 a 2:00 h</div></div>
+<div class="card"><div class="n">Ritual</div><h3>Tántrica</h3><p>Respiración, danza cósmica, meditación, música de cuencos y comida ritual. Incluye dos días de práctica previa en casa, con tus ejercicios guiados.</p><div class="t">3:30 a 5:30 h</div></div>
+</div>
+<p class="sub" style="margin-top:28px;margin-bottom:0">Valor y disponibilidad por WhatsApp. Hay promociones y paquetes.</p>
+</div></section>
+
+<section id="reservar"><div class="wrap">
+<h2>Cómo reservar</h2>
+<p class="sub">Simple y sin prisa. Las sesiones se acuerdan de antemano y puedes cambiar o detener la sesión cuando quieras.</p>
+<div class="steps">
+<div class="step"><div><h3>Escríbeme</h3><p>Cuéntame por qué quieres este estilo de masoterapia y qué te gustaría recibir.</p></div></div>
+<div class="step"><div><h3>Elegimos lugar y hora</h3><p>En hotel (tú reservas la habitación y me indicas número o dirección) o a domicilio u oficina. CDMX, Tlaxcala Centro, Puebla, Querétaro e Hidalgo. Cita con 2 horas de anticipación.</p></div></div>
+<div class="step"><div><h3>Llega relajada</h3><p>Con higiene, sin prisas y con la apertura de expresar lo que deseas con honestidad.</p></div></div>
+<div class="step"><div><h3>Disfruta tu sesión</h3><p>Ambiente cálido, música suave y aromas. Tú marcas el ritmo.</p></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="note">
+<h3>Promociones</h3>
+<p>Recomiéndame con otra clienta y tu siguiente sesión Relajante es gratis. Toma dos sesiones y paga la mitad de la segunda. Pregunta por paquetes y tarifas reducidas.</p>
+</div>
+</div></section>
+
+<section id="preguntas"><div class="wrap">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Es solo para mujeres?</summary><p>Sí. El servicio es únicamente para mujeres.</p></details>
+<details><summary>¿Puedo proponer o cambiar algo durante la sesión?</summary><p>Sí. Puedes sugerir, ajustar o detener la sesión en cualquier momento.</p></details>
+<details><summary>¿Necesito experiencia previa?</summary><p>No. Cada estilo se explica antes de empezar y se adapta a ti.</p></details>
+<details><summary>¿Qué debo considerar antes?</summary><p>Avísame si tienes alguna condición de salud, lesión o alergia. Te pido llegar con higiene y sin prisa.</p></details>
+</div></section>
+
+<section id="contacto"><div class="wrap">
+<div class="contact">
+<div>
+<h2>Agenda tu espacio</h2>
+<p class="sub" style="margin-bottom:0">Escríbeme y resolvemos tus dudas sin compromiso.</p>
+<p style="margin-top:28px"><a class="btn" href="https://wa.me/525583019539?text=Hola%20Aar%C3%B3n%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20una%20sesi%C3%B3n." target="_blank" rel="noopener">WhatsApp +52 55 8301 9539</a></p>
+<p class="meta">Aarón Rivera · MasoTerapia sensmenage<br>sensmenage@hotmail.com<br>sensmenage.mex.tl · sensmenage.blogspot.com</p>
+</div>
+<div><div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges"><path fill="#26302b" d="M4 4h7v1h-7zM13 4h2v1h-2zM16 4h2v1h-2zM20 4h2v1h-2zM23 4h2v1h-2zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h2v1h-2zM18 5h4v1h-4zM23 5h2v1h-2zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h3v1h-3zM17 6h2v1h-2zM20 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM14 7h1v1h-1zM16 7h4v1h-4zM23 7h2v1h-2zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h2v1h-2zM15 8h1v1h-1zM18 8h1v1h-1zM23 8h2v1h-2zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM21 9h3v1h-3zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM13 11h1v1h-1zM15 11h4v1h-4zM20 11h4v1h-4zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM13 12h2v1h-2zM16 12h1v1h-1zM18 12h2v1h-2zM21 12h2v1h-2zM28 12h1v1h-1zM31 12h1v1h-1zM4 13h4v1h-4zM9 13h1v1h-1zM11 13h1v1h-1zM15 13h1v1h-1zM18 13h2v1h-2zM21 13h2v1h-2zM25 13h2v1h-2zM29 13h1v1h-1zM32 13h1v1h-1zM7 14h1v1h-1zM10 14h3v1h-3zM17 14h1v1h-1zM21 14h2v1h-2zM25 14h4v1h-4zM30 14h3v1h-3zM6 15h1v1h-1zM9 15h1v1h-1zM11 15h3v1h-3zM16 15h1v1h-1zM19 15h1v1h-1zM21 15h2v1h-2zM28 15h1v1h-1zM31 15h1v1h-1zM10 16h2v1h-2zM15 16h1v1h-1zM20 16h3v1h-3zM26 16h1v1h-1zM29 16h1v1h-1zM31 16h2v1h-2zM4 17h4v1h-4zM12 17h4v1h-4zM17 17h1v1h-1zM19 17h2v1h-2zM22 17h1v1h-1zM25 17h2v1h-2zM29 17h1v1h-1zM32 17h1v1h-1zM4 18h5v1h-5zM10 18h1v1h-1zM12 18h4v1h-4zM18 18h3v1h-3zM22 18h1v1h-1zM24 18h2v1h-2zM29 18h1v1h-1zM31 18h2v1h-2zM4 19h1v1h-1zM7 19h1v1h-1zM12 19h7v1h-7zM20 19h4v1h-4zM26 19h1v1h-1zM28 19h2v1h-2zM31 19h1v1h-1zM4 20h2v1h-2zM9 20h3v1h-3zM18 20h2v1h-2zM22 20h2v1h-2zM26 20h1v1h-1zM29 20h1v1h-1zM31 20h2v1h-2zM6 21h3v1h-3zM11 21h2v1h-2zM14 21h2v1h-2zM18 21h2v1h-2zM26 21h2v1h-2zM29 21h2v1h-2zM32 21h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h2v1h-2zM13 22h1v1h-1zM15 22h3v1h-3zM21 22h1v1h-1zM25 22h4v1h-4zM31 22h2v1h-2zM5 23h3v1h-3zM11 23h1v1h-1zM14 23h3v1h-3zM19 23h1v1h-1zM23 23h2v1h-2zM27 23h1v1h-1zM29 23h1v1h-1zM31 23h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM9 24h2v1h-2zM13 24h3v1h-3zM20 24h1v1h-1zM24 24h5v1h-5zM12 25h1v1h-1zM17 25h1v1h-1zM19 25h3v1h-3zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h3v1h-3zM4 26h7v1h-7zM14 26h1v1h-1zM18 26h3v1h-3zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h2v1h-2zM4 27h1v1h-1zM10 27h1v1h-1zM17 27h2v1h-2zM20 27h5v1h-5zM28 27h2v1h-2zM31 27h2v1h-2zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM12 28h1v1h-1zM14 28h2v1h-2zM18 28h2v1h-2zM22 28h1v1h-1zM24 28h5v1h-5zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM13 29h2v1h-2zM17 29h3v1h-3zM22 29h1v1h-1zM25 29h1v1h-1zM27 29h2v1h-2zM30 29h1v1h-1zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h1v1h-1zM15 30h1v1h-1zM21 30h1v1h-1zM23 30h3v1h-3zM27 30h3v1h-3zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM14 31h1v1h-1zM16 31h4v1h-4zM24 31h2v1h-2zM28 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h7v1h-7zM20 32h1v1h-1zM24 32h1v1h-1zM27 32h3v1h-3zM31 32h2v1h-2z"/></svg></div><p class="qrcap">Escanea y escríbeme</p></div>
+</div>
+</div></section>
+
+<div class="wrap"><footer>© <span id="y"></span> sensmenage · Aarón Rivera. Servicio de masoterapia y bienestar para mujeres.</footer></div>
+<a class="wa" href="https://wa.me/525583019539?text=Hola%20Aar%C3%B3n%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20una%20sesi%C3%B3n." target="_blank" rel="noopener">WhatsApp</a>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
